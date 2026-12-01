@@ -8,8 +8,8 @@
     <ItemGroup>
         <PackageReference Include="BCrypt.Net-Next" Version="4.2.0" />
         <PackageReference Include="FluentValidation" Version="12.2.0" />
-        <PackageReference Include="MassTransit" Version="9.2.5" />
-        <PackageReference Include="MediatR" Version="14.2.0" />
+        <PackageReference Include="MassTransit" Version="9.3.0" />
+        <PackageReference Include="MediatR" Version="15.0.0" />
         <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
         <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.23.0" />
     </ItemGroup>
